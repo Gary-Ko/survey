@@ -1,0 +1,5 @@
+{
+  "name": "风险评估",
+  "description": "Admin panel for Singularity Storm platform featuring page configuration and risk assessment settings.",
+  "requestFramePermissions": []
+}
